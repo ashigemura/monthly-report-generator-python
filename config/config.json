@@ -1,0 +1,18 @@
+{
+    "paths": {
+        "sales_path": "./sample_data/売上_sample.csv",
+        "product_path": "./sample_data/商品マスタ_sample.csv",
+        "staff_path": "./sample_data/担当者_sample.csv",
+        "output_dir": "./output"
+    },
+    "report": {
+        "top_n": 10,
+        "prev_ratio_min": 0.8,
+        "prev_ratio_max": 1.1,
+        "output_type": "both"
+    },
+    "output": {
+        "graph_file": "sales_graph.png",
+        "excel_prefix": "monthly_report"
+    }
+}

@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.vscode/
+output/
+dist/
+build/
+*.spec
